@@ -1,0 +1,104 @@
+{
+  "checkpoint": "C:\\Users\\davil\\IsaacLab\\logs\\rsl_rl\\pickplace_pro_franka\\2026-12-19_16-01-13_pro_v7\\model_36000.pt",
+  "overall": {
+    "total_envs": 900,
+    "strict_placed_pct": 65.33,
+    "median_final_err_cm": 2.97,
+    "median_time_to_place_s": 4.4,
+    "oob_pct": 2.0,
+    "abnormal_pct": 0.0,
+    "mean_reward": 120.22
+  },
+  "per_shape": [
+    {
+      "shape": "Cube 5x5x5 cm",
+      "envs": 100,
+      "strict_placed_pct": 76.0,
+      "median_final_err_cm": 3.0,
+      "median_time_to_place_s": 4.37,
+      "oob_pct": 0.0,
+      "abnormal_pct": 0.0,
+      "mean_reward": 150.78
+    },
+    {
+      "shape": "Box 2.5x5x5 cm",
+      "envs": 100,
+      "strict_placed_pct": 76.0,
+      "median_final_err_cm": 2.76,
+      "median_time_to_place_s": 4.1,
+      "oob_pct": 0.0,
+      "abnormal_pct": 0.0,
+      "mean_reward": 149.15
+    },
+    {
+      "shape": "Bar 2.5x2.5x5 cm",
+      "envs": 100,
+      "strict_placed_pct": 78.0,
+      "median_final_err_cm": 2.7,
+      "median_time_to_place_s": 3.83,
+      "oob_pct": 0.0,
+      "abnormal_pct": 0.0,
+      "mean_reward": 142.2
+    },
+    {
+      "shape": "Thin Slab 1x5x5 cm",
+      "envs": 100,
+      "strict_placed_pct": 71.0,
+      "median_final_err_cm": 3.65,
+      "median_time_to_place_s": 4.93,
+      "oob_pct": 0.0,
+      "abnormal_pct": 0.0,
+      "mean_reward": 115.15
+    },
+    {
+      "shape": "Sphere r=2 cm",
+      "envs": 100,
+      "strict_placed_pct": 68.0,
+      "median_final_err_cm": 2.6,
+      "median_time_to_place_s": 3.97,
+      "oob_pct": 4.0,
+      "abnormal_pct": 0.0,
+      "mean_reward": 127.8
+    },
+    {
+      "shape": "Capsule r=2.5 h=10 cm",
+      "envs": 100,
+      "strict_placed_pct": 55.0,
+      "median_final_err_cm": 2.46,
+      "median_time_to_place_s": 5.43,
+      "oob_pct": 4.0,
+      "abnormal_pct": 0.0,
+      "mean_reward": 88.77
+    },
+    {
+      "shape": "Long Capsule r=2.5 h=20 cm",
+      "envs": 100,
+      "strict_placed_pct": 61.0,
+      "median_final_err_cm": 3.16,
+      "median_time_to_place_s": 4.97,
+      "oob_pct": 4.0,
+      "abnormal_pct": 0.0,
+      "mean_reward": 109.79
+    },
+    {
+      "shape": "Thin Rod r=1 h=20 cm",
+      "envs": 100,
+      "strict_placed_pct": 29.0,
+      "median_final_err_cm": 4.49,
+      "median_time_to_place_s": 5.33,
+      "oob_pct": 3.0,
+      "abnormal_pct": 0.0,
+      "mean_reward": 52.09
+    },
+    {
+      "shape": "Cylinder r=2.5 h=5.5 cm",
+      "envs": 100,
+      "strict_placed_pct": 74.0,
+      "median_final_err_cm": 2.65,
+      "median_time_to_place_s": 4.33,
+      "oob_pct": 3.0,
+      "abnormal_pct": 0.0,
+      "mean_reward": 146.26
+    }
+  ]
+}
